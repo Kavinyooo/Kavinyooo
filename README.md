@@ -58,7 +58,7 @@ Electronics & Communication Engineering Student | FPGA | Embedded Systems | Digi
 
 📶 PWM Generator
 
-🤖 RoboPet
+🤖 SentioBot
 
 🚗 CarVerse Database Management System
 
